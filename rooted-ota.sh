@@ -98,7 +98,7 @@ APATCH_PREINSTALL_MANAGER=${APATCH_PREINSTALL_MANAGER:-'false'}
 # `fastboot boot` test on mustang. Keep this independently pinned so Renovate
 # can propose later KernelPatch releases without silently changing builds.
 # renovate: datasource=github-releases packageName=bmax121/KernelPatch versioning=loose
-DEFAULT_KERNELPATCH_VERSION=0.13.9
+DEFAULT_KERNELPATCH_VERSION=0.14.0
 KERNELPATCH_VERSION=${KERNELPATCH_VERSION:-${DEFAULT_KERNELPATCH_VERSION}}
 # Optional immutable source commit in KERNELPATCH_SOURCE_REPO. When set, kpimg
 # and kptools are both built from this exact commit. This is intended for
